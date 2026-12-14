@@ -12,16 +12,6 @@
         - Coordinate procurement of components, materials, and resources required for prototype development and implementation.
         - Provide guidance on feasibility, usability, documentation quality, and client-centered engineering design.
 
-    - title: Search Engine Evaluator
-      institution: TELUS International
-      year: Jun 2024 - Present
-      description:
-        - Evaluate search engine results for relevance, accuracy, completeness, and alignment with user intent.
-        - Review web pages and online content to assess quality, reliability, usability, and cultural appropriateness.
-        - Analyze search result patterns and content characteristics to support improvements in information retrieval quality.
-        - Apply structured evaluation guidelines with consistency, attention to detail, and analytical judgment.
-        - Stay current with search engine trends, web content practices, and digital information quality standards.
-
     - title: System Engineering Intern
       institution: AirShare Inc., Ottawa, Canada
       year: Sep 2023 - Mar 2024
@@ -31,16 +21,6 @@
         - Supported sensor calibration, sensor fusion, and data validation activities to improve system-level accuracy.
         - Coordinated procurement and field testing activities to support efficient project execution and high-quality outcomes.
         - Assisted with troubleshooting, technical documentation, and system performance evaluation.
-
-    - title: Front-End Associate
-      institution: Walmart Canada, Ottawa, Canada
-      year: May 2022 - Sep 2024
-      description:
-        - Delivered customer service in a high-volume retail environment while resolving inquiries and supporting positive customer experiences.
-        - Processed transactions accurately, handled payments, and maintained cash register accountability.
-        - Communicated product information, promotions, and store policies to customers.
-        - Supported returns, issue resolution, and customer satisfaction in accordance with company procedures.
-        - Collaborated with team members to maintain an organized, safe, and efficient checkout environment.
 
 - title: Academic Experience
   type: time_table
@@ -131,11 +111,11 @@
 
     - year: 2026
       items:
-        - 'Savari, M., Horsevad, N., Kooij, R. E., Chamanbaz, M., Wernli, D., & Bouffanais, R. <a href="https://doi.org/10.1038/s41598-026-66142-8">Social Contagion Drives Collective Consensus Formation on Scale-Free Networks</a>. Scientific Reports.'
+        - 'Savari, M., Horsevad, N., Kooij, R. E., Chamanbaz, M., Wernli, D., & Bouffanais, R. <a href="https://doi.org/10.1038/s41598-026-66142-8">Social Contagion Drives Collective Consensus Formation on Scale-Free Networks</a>. Scientific Reports. doi:10.1038/s41598-026-66142-8'
 
     - year: 2023
       items:
-        - "Kwa, H. L., Kit, J. L., Horsevad, N., Philippot, J., Savari, M., & Bouffanais, R. Adaptivity: A Path Towards General Swarm Intelligence? Frontiers in Robotics and AI, 10, 1163185."
+        - 'Kwa, H. L., Kit, J. L., Horsevad, N., Philippot, J., Savari, M., & Bouffanais, R. <a href="https://doi.org/10.3389/frobt.2023.1163185">Adaptivity: A Path Towards General Swarm Intelligence?</a> Frontiers in Robotics and AI, 10, 1163185. doi:10.3389/frobt.2023.1163185'
 
 - title: Conferences
   type: time_table
