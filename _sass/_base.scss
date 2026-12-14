@@ -675,6 +675,12 @@ footer.sticky-bottom {
     margin-top: 2rem;
     margin-bottom: -2rem;
     text-align: right;
+
+    // Labels longer than a year (e.g. "In preparation") would overlap the
+    // first title, so they sit on their own line instead.
+    &.year-label {
+      margin-bottom: 0.75rem;
+    }
   }
 
   .publication-item {
