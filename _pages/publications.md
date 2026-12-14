@@ -10,6 +10,12 @@ nav_order: 2
 <div class="publications">
 
 
+<h2 class="year">2026</h2>
+<div class="publication-item">
+  <p><strong>Leveraging social contagion to foster consensus in collective decision-making</strong><br>
+  <span class="publication-byline"><strong>Savari, M.</strong> (2026). Ph.D. thesis, Department of Mechanical Engineering, University of Ottawa. Supervised by R. Bouffanais. Defended November 2026.</span></p>
+</div>
+
 <h2 class="year">2025</h2>
 <div class="publication-item">
   <p><strong>How social contagions shape collective consensus in the presence of scale-free networks</strong><br>
@@ -19,11 +25,16 @@ nav_order: 2
 </div>
 
 <div class="publication-item">
-  <p><strong>Leveraging social contagion to foster consensus in collective decision-making</strong><br>
-  <span class="publication-byline"><strong>Savari, M.</strong>, & Bouffanais, R. (2025). Conference presentation, International Conference on Computational Science (ICCS), Singapore.</span></p>
+  <p><strong>How social contagions shape collective consensus in the presence of scale-free networks</strong><br>
+  <span class="publication-byline"><strong>Savari, M.</strong>, Wernli, D., & Bouffanais, R. (2025). Conference presentation, International Conference on Computational Science (ICCS 2025), Singapore.</span></p>
 </div>
 
 <h2 class="year">2023</h2>
+<div class="publication-item">
+  <p><strong>Leveraging social contagion to foster consensus in collective decision-making</strong><br>
+  <span class="publication-byline"><strong>Savari, M.</strong>, Horsevad, N., & Bouffanais, R. (2023). Conference presentation, 23rd International Conference on Computational Science (ICCS 2023), Prague, Czech Republic.</span></p>
+</div>
+
 <div class="publication-item">
   <p><strong>Adaptivity: a path towards general swarm intelligence?</strong><br>
   <span class="publication-byline">Kwa, H. L., Kit, J. L., Horsevad, N., Philippot, J., <strong>Savari, M.</strong>, & Bouffanais, R. (2023). <em>Frontiers in Robotics and AI</em>, 10, 1163185.</span><br>

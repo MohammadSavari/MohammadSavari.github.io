@@ -49,6 +49,7 @@
       institution: Telfer School of Management, University of Ottawa, Ottawa, Canada
       year: May 2025 - Present
       description:
+        - Map the governors and funders of voluntary sustainability standards organizations (VSSOs) to trace how influence and resources connect organizations across the global standards landscape.
         - Identify and characterize sub-networks, communities, and topological properties in complex global networks using network science methods.
         - Collect, clean, and integrate data through web scraping, natural language processing, manual extraction, and entity-matching protocols.
         - Investigate mechanisms driving network formation, network evolution, and inter-organizational relationships in complex systems.
@@ -57,7 +58,7 @@
 
     - title: Social Contagion Researcher
       institution: Faculty of Engineering, University of Ottawa, Ottawa, Canada
-      year: Sep 2021 - Present
+      year: Sep 2021 - Nov 2026
       description:
         - Develop computational models to study social contagion, consensus formation, and information propagation on complex networks.
         - Contribute to a new modeling framework that integrates system dynamics into the analysis of social contagion processes.
@@ -87,10 +88,10 @@
   contents:
     - title: Ph.D. in Mechanical Engineering
       institution: University of Ottawa, Ottawa, Canada
-      year: 2021 - 2026 expected
+      year: 2021 - 2026
       description:
-        - "<b>Thesis Title:</b> Fostering Consensus Using Social Contagion"
-        - Pursuing doctoral research in complex systems, social contagion, consensus formation, and computational network modeling.
+        - "<b>Thesis:</b> Leveraging Social Contagion to Foster Consensus in Collective Decision-Making (defended November 2026)"
+        - Doctoral research in complex systems, social contagion, consensus formation, and computational network modeling.
         - Granted direct admission to the Ph.D. program from a bachelor's degree.
         - Awarded a full admission scholarship and merit scholarship from the University of Ottawa.
 

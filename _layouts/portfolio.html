@@ -2,7 +2,7 @@
 <html lang="{{ site.lang }}">
   <head>
     {% include head.html %}
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js" integrity="sha256-W1eZ5vjGgGYyB6xbQu4U7tKkBvp69I9QwVTwwLFWaUY=" crossorigin="anonymous"></script>
 	<style>
 	  .portfolio-viewer {
 		position: relative;
@@ -142,7 +142,7 @@
     <script>
       pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
-      const pdfPath = '{{ site.baseurl }}{{ page.pdf_file }}';
+      const pdfPath = {{ page.pdf_file | relative_url | jsonify }};
       let pdfDoc = null;
       let currentPage = 1;
 
@@ -153,13 +153,14 @@
 
       async function loadPDF() {
         try {
-          pdfDoc = await pdfjsLib.getDocument(pdfPath).promise;
+          // isEvalSupported: false mitigates CVE-2024-4367 in pdf.js < 4.2.67
+          pdfDoc = await pdfjsLib.getDocument({ url: pdfPath, isEvalSupported: false }).promise;
           document.getElementById('pageCount').textContent = pdfDoc.numPages;
           loadingDiv.style.display = 'none';
           canvas.style.display = 'block';
           renderPage(1);
         } catch (error) {
-          loadingDiv.textContent = 'Error loading PDF. Make sure the PDF path is correct in portfolio.md';
+          loadingDiv.innerHTML = 'The preview could not be loaded. <a href="' + pdfPath + '" target="_blank" rel="noopener noreferrer">Open the PDF directly</a>.';
           console.error('Error loading PDF:', error);
         }
       }
